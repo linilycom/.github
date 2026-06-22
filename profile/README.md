@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/linilycom/branding/main/linily-icon.svg" width="96" alt="linily icon">
+<img src="linily-icon.svg" width="96" alt="linily icon">
 
 # linily
 
@@ -26,9 +26,9 @@ Don't compete for the feed; own the **relationship layer underneath it**. The fa
 
 | Repo | What it is |
 |------|------------|
-| [**context**](https://github.com/linilycom/context) | Product concept, MVP scope, phased roadmap, and the 16-week sprint plan. Start here. |
-| [**hasura**](https://github.com/linilycom/hasura) | Database — Postgres 16 schema, migrations, and Hasura v2 metadata. The verified human graph. |
-| [**branding**](https://github.com/linilycom/branding) | Brand identity — logo, icon, and full brand guidelines. |
+| **context** | Product concept, MVP scope, phased roadmap, and the 16-week sprint plan. |
+| **hasura** | Database — Postgres 16 schema, migrations, and Hasura v2 metadata. The verified human graph. |
+| **branding** | Brand identity — logo, icon, and full brand guidelines. |
 
 ## Phasing
 
