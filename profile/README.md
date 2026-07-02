@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="linily-icon.svg" width="96" alt="linily icon">
+<img src="linily-icon.svg" width="96" alt="linily">
 
 # linily
 
 **your people, connected**
 
-A verified, self-correcting graph of real human connections — built one bond at a time, by letting families draw their own tree.
+A verified, self-correcting graph of real human connection — built by letting families draw their own tree.
 
 </div>
 
@@ -16,32 +16,18 @@ A verified, self-correcting graph of real human connections — built one bond a
 
 Everyone already has a family tree. Almost no one has a **verified** one — that's the whole opportunity.
 
-Don't compete for the feed; own the **relationship layer underneath it**. The family-tree builder is the wedge (single-player value from the first three nodes). The WhatsApp invite + green-check loop is the engine. The asset accumulating underneath is a **verified human graph** no incumbent can rebuild.
+Don't compete for the feed; own the **relationship layer underneath it**. The family-tree builder is the wedge — single-player value from the first three nodes. The invite + green-check loop is the engine. The asset accumulating underneath is a **verified human graph** no incumbent can rebuild.
 
 - **Wedge** — the family-tree builder
 - **Loop** — seed → gap → invite → continue → reward → repeat
-- **Moat** — many relatives verify the same nodes, so data gets *more* accurate over time
+- **Moat** — many relatives verify the same nodes, so the data gets *more* accurate over time
 
-## Repositories
+## How it works
 
-| Repo | What it is |
-|------|------------|
-| **context** | Product concept, MVP scope, phased roadmap, and the 16-week sprint plan. |
-| **hasura** | Database — Postgres 16 schema, migrations, and Hasura v2 metadata. The verified human graph. |
-| **branding** | Brand identity — logo, icon, and full brand guidelines. |
-
-## Phasing
-
-1. **Loop** — prove invited relatives build & verify (MVP, one real clan)
-2. **Depth** — the 3D viewer, AI reach-path, person & clan feeds
-3. **Money** — events, announcements, inheritance calculator, premium
-4. **Platform** — public lineages, researcher tools, learning layer
-
-## Stack at a glance
-
-- **Data** — Postgres 16 + Hasura GraphQL Engine v2 · one graph, one grammar (blood, marriage, social ties in a single edge table)
-- **Identity** — phone-OTP verification · `person` (a node, possibly unclaimed) vs `user` (a verified, reachable human)
-- **Container** — the `clan` holds every node, edge, invite, post, and poster · private by default
+- **Draw** — add yourself and your closest relatives. Value from the first three nodes: no email gate, no password.
+- **Invite** — every gap in the tree is an invitation. Relatives join over a shared link and fill in their own branch.
+- **Verify** — many relatives confirm the same people. Verified is a green check you earn, not one you claim.
+- **Reach** — ask *"how am I connected to this person?"* and see the shortest real chain of bonds between you.
 
 ## The mark
 
@@ -53,6 +39,8 @@ The mark hides in the middle of the name. The two **i**'s are two people — the
 | **Bond coral** | `#FB6F59` | The bond, CTAs, moments of connection |
 | **Paper** | `#F4F1EC` | Default warm background |
 | **Verified** | `#1F8A5B` | Product state only — the green check |
+
+Typeface: Plus Jakarta Sans + Space Mono.
 
 ---
 
